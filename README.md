@@ -1,0 +1,2 @@
+# G-zdenur
+Sanver
